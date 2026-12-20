@@ -265,7 +265,7 @@ print(classification_report(y_test, y_pred))
 # had moeite met dit te begrijpen dus dit voorbeeld helpt me precision en recall te begrijpen
 
 # Het model doet dus goed bij het voorspellen voor <50k omdat hiervoor meer data was
-# >50k is het zwakke punt. Recall is enkel 0.60%, dus uit 10 high earners heeft het 4 keer fout.
+# >50k is het zwakke punt. Recall is enkel 0.60, dus uit 10 high earners heeft het 4 keer fout.
 # Accuracy lijkt dus beter dan het is als we rekening houden met bias. Als er meer high earners waren in de testdata zal het waarschijnlijk een lagere accuracy hebben.
 # Als de testdata bijvoorbeeld een grotere mix van rassen had, zou de accuracy ook hard kunnen veranderen
 # Dit kan ook zo zijn voor andere eigenschappen zoals sex, native_country
